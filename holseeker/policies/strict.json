@@ -1,0 +1,1 @@
+{"allowlist":[],"denylist":[],"description":"Strict — production and shared machines. Blocks critical, high and medium; even low-risk actions ask first. Use when a mistake could cost a client or a grade.","name":"strict","rule_overrides":{},"severity_decisions":{"critical":"block","high":"block","low":"ask","medium":"block"}}
